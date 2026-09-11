@@ -1,3 +1,3 @@
 # MLops-zoomcamp
 
-this is the test 
+this is example
